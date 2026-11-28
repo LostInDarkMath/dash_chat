@@ -1,4 +1,4 @@
-part of dash_chat;
+part of '../../dash_chat.dart';
 
 class QuickReply extends StatelessWidget {
   final Reply reply;
@@ -20,8 +20,8 @@ class QuickReply extends StatelessWidget {
     this.constraints,
     this.onReply,
     required this.reply,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   Widget build(BuildContext context) {

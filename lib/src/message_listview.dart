@@ -1,4 +1,4 @@
-part of dash_chat;
+part of '../dash_chat.dart';
 
 class MessageListView extends StatefulWidget {
   final List<ChatMessage> messages;
@@ -73,8 +73,8 @@ class MessageListView extends StatefulWidget {
     this.messagePadding = const EdgeInsets.all(8.0),
     this.textBeforeImage = true,
     this.messageDecorationBuilder,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   State<MessageListView> createState() => _MessageListViewState();
@@ -216,7 +216,7 @@ class _MessageListViewState extends State<MessageListView> {
                                       widget.onLongPressMessage!(
                                           widget.messages[i]);
                                     } else {
-                                      showBottomSheet<void>(
+                                      showBottomSheet(
                                           context: context,
                                           builder: (context) =>  Column(
                                                   mainAxisSize:

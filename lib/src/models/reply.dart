@@ -1,4 +1,4 @@
-part of dash_chat;
+part of '../../dash_chat.dart';
 
 /// Used for providing replies in quick replies
 class Reply {

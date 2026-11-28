@@ -1,4 +1,4 @@
-part of dash_chat;
+part of '../dash_chat.dart';
 
 /// A complete chat UI which is inspired by [react-native-gifted-chat]
 /// Highly customizable and helps developing chat UI faster
@@ -284,7 +284,7 @@ class DashChat extends StatefulWidget {
   final ScrollToBottomStyle scrollToBottomStyle;
 
   const DashChat({
-    Key? key,
+    super.key,
     this.scrollToBottomStyle = const ScrollToBottomStyle(),
     this.avatarMaxSize = 30.0,
     this.inputTextDirection = TextDirection.ltr,
@@ -360,7 +360,7 @@ class DashChat extends StatefulWidget {
     this.messagePadding = const EdgeInsets.all(8.0),
     this.textBeforeImage = true,
     this.messageDecorationBuilder,
-  }) : super(key: key);
+  });
 
   @override
   DashChatState createState() => DashChatState();
@@ -527,8 +527,7 @@ class DashChatState extends State<DashChat> {
                               children: <Widget>[
                                 ...widget.messages.last.quickReplies!.values!
                                     .sublist(0, widget.messages.last.quickReplies!.values!.length <= 3 ? widget.messages.last.quickReplies!.values!.length : 3)
-                                    .map(_mapReply)
-                                    .toList(),
+                                    .map(_mapReply),
                               ],
                             ),
                     ),

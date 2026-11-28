@@ -1,12 +1,12 @@
-part of dash_chat;
+part of '../../dash_chat.dart';
 
 class DateBuilder extends StatelessWidget {
   const DateBuilder({
     required this.date,
     this.customDateBuilder,
     this.dateFormat,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   final DateTime date;
   final Widget Function(String)? customDateBuilder;

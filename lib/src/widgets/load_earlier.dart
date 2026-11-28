@@ -1,11 +1,11 @@
-part of dash_chat;
+part of '../../dash_chat.dart';
 
 class LoadEarlierWidget extends StatelessWidget {
   const LoadEarlierWidget({
-    Key? key,
+    super.key,
     this.onLoadEarlier,
     required this.defaultLoadCallback,
-  }) : super(key: key);
+  });
 
   final Function? onLoadEarlier;
   final void Function(bool) defaultLoadCallback;

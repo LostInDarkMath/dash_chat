@@ -1,4 +1,4 @@
-part of dash_chat;
+part of '../../dash_chat.dart';
 
 /// Custom scroll behaviour for the the [ChatView].
 class CustomScrollBehaviour extends ScrollBehavior {

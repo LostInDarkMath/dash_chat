@@ -1,22 +1,23 @@
 name: dash_chat
 description: The most complete Chat UI for flutter inspired by react-native-gifted-chat.
-version: 1.2.0
+version: 2.0.0
 homepage: https://github.com/LostInDarkMath/dash_chat
 
 environment:
-  sdk: '>=3.0.0 <4.0.0'
-  flutter: ">=3.10.0"
+  sdk: ^3.14.0
+  flutter: ">=3.50.0"
 
 dependencies:
   flutter:
     sdk: flutter
   flutter_parsed_text: ^2.2.1
-  uuid: ^3.0.7
-  intl: ^0.18.0
+  uuid: ^4.6.0
+  intl: ^0.20.3
   transparent_image: ^2.0.1
+  material_ui: ^1.11.1
 
 dev_dependencies:
-  flutter_lints: ^2.0.1
+  flutter_lints: ^6.0.0
   flutter_test:
     sdk: flutter
 

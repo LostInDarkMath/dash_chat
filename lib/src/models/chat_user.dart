@@ -1,4 +1,4 @@
-part of dash_chat;
+part of '../../dash_chat.dart';
 
 /// ChatUser used to show distinguish between different people
 /// in a chat conversation or a chat group
@@ -64,9 +64,9 @@ class ChatUser {
     'firstName': firstName,
     'lastName': lastName,
     'avatar': avatar,
-    'containerColor': containerColor != null ? containerColor!.value : null,
+    'containerColor': containerColor?.toARGB32(),
     'lastOnline': lastOnline?.millisecondsSinceEpoch,
-    'color': color != null ? color!.value : null,
+    'color': color?.toARGB32(),
     'customProperties': customProperties,
   };
 }

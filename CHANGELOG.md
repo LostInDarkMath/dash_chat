@@ -1,3 +1,13 @@
+## [2.0.0]
+- **Breaking:** Requires Flutter >= 3.50.0 (Dart >= 3.14).
+- **Breaking:** Migrated from `package:flutter/material.dart` to the standalone [`material_ui`](https://pub.dev/packages/material_ui) package.
+  Apps using `dash_chat` must use `material_ui` as well (`dart fix --apply --code=migrate_design_widgets`).
+  Otherwise `Theme.of` and `Scaffold.of` inside `dash_chat` won't find the app's theme and scaffold, and
+  `InputDecoration` from `flutter/material.dart` can't be passed to `DashChat.inputDecoration`.
+- Updated dependencies: `intl` ^0.20.3, `uuid` ^4.6.0, `flutter_lints` ^6.0.0.
+- Fixed compile error with `showBottomSheet` on current Flutter versions.
+- Replaced deprecated `Color.value` with `Color.toARGB32()`.
+
 ## [1.2.0]
 - I forked the library ;)
 - Update dependencies, added lints and huge cleanup.

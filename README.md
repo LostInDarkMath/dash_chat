@@ -13,6 +13,15 @@ dependencies:
       url: https://github.com/LostInDarkMath/dash_chat.git
 ```
 
+### Requirements
+Since version 2.0.0 this package requires Flutter >= 3.50.0 and uses the standalone
+[`material_ui`](https://pub.dev/packages/material_ui) package instead of `package:flutter/material.dart`.
+Your app has to use `material_ui` as well, otherwise the chat won't pick up your app's theme.
+Migrate your app with:
+```sh
+dart fix --apply --code=migrate_design_widgets
+```
+
 ## Features that were already in the original package
 - Fully customizable components
 - Copy messages to clipboard

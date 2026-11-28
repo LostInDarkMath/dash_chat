@@ -1,4 +1,4 @@
-part of dash_chat;
+part of '../dash_chat.dart';
 
 class ChatInputToolbar extends StatelessWidget {
   final TextEditingController controller;
@@ -32,7 +32,7 @@ class ChatInputToolbar extends StatelessWidget {
   final TextInputAction? textInputAction;
 
   const ChatInputToolbar({
-    Key? key,
+    super.key,
     this.textDirection = TextDirection.ltr,
     required this.focusNode,
     this.scrollController,
@@ -62,7 +62,7 @@ class ChatInputToolbar extends StatelessWidget {
     this.showTrailingBeforeSend = true,
     this.inputToolbarPadding = const EdgeInsets.all(0.0),
     this.inputToolbarMargin = const EdgeInsets.all(0.0),
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

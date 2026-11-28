@@ -1,4 +1,4 @@
-part of dash_chat;
+part of '../../dash_chat.dart';
 
 /// Quick replies will contain all the replies that should
 /// be shown to the user

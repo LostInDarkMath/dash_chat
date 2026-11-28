@@ -1,4 +1,4 @@
-part of dash_chat;
+part of '../../dash_chat.dart';
 
 /// Avatar container for the the chat view uses a [CircleAvatar]
 /// widget as default which can be overridden by providing
@@ -35,8 +35,8 @@ class AvatarContainer extends StatelessWidget {
     this.avatarBuilder,
     this.constraints,
     this.avatarMaxSize,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   Widget build(BuildContext context) {

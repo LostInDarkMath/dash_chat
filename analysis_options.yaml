@@ -10,6 +10,8 @@
 include: package:flutter_lints/flutter.yaml
 
 analyzer:
+  exclude:
+    - build/**
   language:
     strict-inference: true
     strict-casts: true
@@ -34,7 +36,6 @@ linter:
     constant_identifier_names: false # I like to write constant identifier names in UPPER_CASE
     prefer_single_quotes: true
     unawaited_futures: true
-    unsafe_html: true
 
   # Additional information about this file can be found at
   # https://dart.dev/guides/language/analysis-options

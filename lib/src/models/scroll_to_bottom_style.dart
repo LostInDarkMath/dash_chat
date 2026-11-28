@@ -1,4 +1,4 @@
-part of dash_chat;
+part of '../../dash_chat.dart';
 
 class ScrollToBottomStyle {
   /// Background color of the scrollToBottom widget

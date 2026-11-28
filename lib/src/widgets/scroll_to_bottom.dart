@@ -1,4 +1,4 @@
-part of dash_chat;
+part of '../../dash_chat.dart';
 
 class ScrollToBottom extends StatelessWidget {
   final Function? onScrollToBottomPress;
@@ -11,8 +11,8 @@ class ScrollToBottom extends StatelessWidget {
     required this.scrollController,
     required this.inverted,
     required this.scrollToBottomStyle,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   Widget build(BuildContext context) {

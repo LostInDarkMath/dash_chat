@@ -1,4 +1,4 @@
-part of dash_chat;
+part of '../../dash_chat.dart';
 
 /// MessageContainer is just a wrapper around [Text], [Image]
 /// component to present the message
@@ -82,8 +82,8 @@ class MessageContainer extends StatelessWidget {
     this.buttons,
     this.messagePadding = const EdgeInsets.all(8.0),
     this.messageDecorationBuilder,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   Widget build(BuildContext context) {

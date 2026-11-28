@@ -1,4 +1,4 @@
-part of dash_chat;
+part of '../../dash_chat.dart';
 
 // ignore: non_constant_identifier_names
 final DATETIME_UNREAD = DateTime(1, 1, 1);
